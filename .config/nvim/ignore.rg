@@ -34,7 +34,6 @@ Postman/
 PycharmProjects/
 Sync/
 Videos/
-dotfiles/
 go/pkg/
 pycharm/
 

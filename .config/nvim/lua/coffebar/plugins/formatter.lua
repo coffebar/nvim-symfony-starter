@@ -14,7 +14,7 @@ end
 local function getGlobalNodeModulesPath()
   local path = vim.fn.trim(vim.fn.system("npm root -g"))
   if vim.v.shell_error ~= 0 or path == "" then
-    return vim.fn.expand("~/.local/share/pnpm/global/5/node_modules/")
+    return vim.fn.expand("~/.local/lib/node_modules/")
   end
   return path .. "/"
 end
@@ -75,7 +75,7 @@ local pythonConfig = function()
 end
 
 local stylua = function()
-  return { exe = "/usr/bin/stylua", stdin = false, try_node_modules = false }
+  return { exe = "stylua", stdin = false, try_node_modules = false }
 end
 
 -- Provides the Format, FormatWrite, FormatLock, and FormatWriteLock commands
